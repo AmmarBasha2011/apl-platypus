@@ -1,0 +1,18 @@
+{
+  "name": "platypus",
+  "version": "1.0.0",
+  "title": "مكتبة platypus للغة APL",
+  "description": "خوارزميات تحسين. كلمات عربية للغة APL تلف حزمة platypus.",
+  "entry": "platypus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "platypus-opt"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "platypus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-platypus"
+}
